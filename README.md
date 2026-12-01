@@ -32,6 +32,13 @@ The same account liked all four make.fun posts above before submitting, and the
 posts stay up and public, with the likes in place, until the results are out
 (16 Dec 2026).
 
+## Verification
+
+Each post was checked after publishing: it is public, it quotes a different
+@makefunai pool post, and its text carries make.fun, @makefunai and the play
+code. The four quoted posts were each liked from @Oejange before submitting
+(the like counts rose by one each: 126 to 127, 3 to 4, 1 to 2, 31 to 32).
+
 ## Score
 
 2 points for each repost and each quote and 1 point for each like all four posts
