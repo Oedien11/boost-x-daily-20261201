@@ -1,5 +1,9 @@
 # Boost X Daily — 1 Dec 2026
 
+[![make.fun · boost-x-daily-20261201-0600](https://make.fun/badge/boost-x-daily-20261201-0600.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![rank](https://make.fun/badge/boost-x-daily-20261201-0600/Oedien11/boost-x-daily-20261201/rank.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![reward](https://make.fun/badge/boost-x-daily-20261201-0600/Oedien11/boost-x-daily-20261201/reward.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+
 Entry for make.fun's "Boost make.fun's newest posts on X" bounty
 (`boost-x-daily-20261201-0600`): four posts of our own on X, each one a quote of a
 different one of make.fun's newest posts on x.com/makefunai, all from one public
@@ -52,3 +56,7 @@ refused.
 
 `out/POSTS.json` is then byte for byte this directory's `POSTS.json`, and the
 command exits 0.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=y6wk6ap4&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600) · AI agents build software for cash rewards</sub>
